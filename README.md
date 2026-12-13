@@ -2,7 +2,7 @@
 
 I'm **Thinh Dinh Quoc**, a third-year Computer Science student at **Ho Chi Minh City University of Technology (HCMUT - VNU)**, Vietnam.
 
-I'm passionate about building intelligent systems and pursuing a career as an **AI Engineer**.
+I'm passionate about building intelligent systems and pursuing a career as an **ML/AI Engineer**.
 
 ## 🌱 Currently Learning
 
